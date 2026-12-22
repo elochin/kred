@@ -1,0 +1,20 @@
+build_lib(
+  LIBNAME kred
+  SOURCE_FILES
+    model/som-map.cc
+    model/kred-queue-disc.cc
+    helper/kred-helper.cc
+  HEADER_FILES
+    model/som-map.h
+    model/kred-queue-disc.h
+    helper/kred-helper.h
+  TEST_SOURCES
+    test/kred-test-suite.cc
+  LIBRARIES_TO_LINK
+    ${libcore}
+    ${libnetwork}
+    ${libtraffic-control}
+    ${libinternet}
+    ${libapplications}
+    ${libpoint-to-point}
+)
